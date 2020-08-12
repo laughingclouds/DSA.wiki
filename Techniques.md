@@ -1,4 +1,4 @@
 ## Two pointers
 We start with a problem: Given a sorted(asc) array having n integers, find if there exists any pair of elements arr[i], arr[j] such that their sum is equal to x.
 
-solution: 
+solution: [SumEqualToPairOfElements.py](https://github.com/r3a10god/Cp-Tricks-and-techniques/blob/master/Techniques/two_pointers/SumEqualToPairOfElements.py)
