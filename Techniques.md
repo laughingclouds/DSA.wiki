@@ -5,4 +5,4 @@ solution:
 1. [SumEqualToPairOfElements.py](https://github.com/r3a10god/Cp-Tricks-and-techniques/blob/master/Techniques/two_pointers/SumEqualToPairOfElements.py)
 2. [SumEqualToPairOfElements.cpp](https://github.com/r3a10god/Cp-Tricks-and-techniques/blob/master/Techniques/two_pointers/SumEqualToPairOfElements.cpp)
 ***
-Go to home page for original problem statement and for more problems
+Go to home page for original problem statement and for more problems on this topic
